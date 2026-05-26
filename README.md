@@ -34,8 +34,8 @@ The wound matters more.
 
 Early recurring ideas include:
 
-- **The Rookie** — the ordinary man pulled into the Agency after wishing for a more meaningful life.
-- **The Beggar / Samurai** — a street figure who may be mentor, recruiter, trickster, or all three.
+- **The Rookie / The Guy** — the ordinary man pulled into the Agency after wishing for a more meaningful life.
+- **The Samurai** — a street figure who may be mentor, recruiter, trickster, or all three.
 - **The Femme Fatale** — nightclub glamour, bad habits, and apparently a recurring problem with drugging the Rookie.
 - **The Scientist** — obsessed with repeated experiments and impossible outcomes, usually near property damage.
 - **The Meister** — the one laughing because he has seen this disaster before.
